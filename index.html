@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aroma Café - Fresh Coffee, Cozy Vibes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo">
+                <h2>Aroma Café</h2>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <!-- Cart Icon -->
+            <div class="cart-icon" id="cartIcon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Aroma Café</h1>
+            <p class="hero-subtitle">Fresh coffee, cozy vibes.</p>
+            <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        </div>
+    </section>
+
+    <!-- Promotional Video Section -->
+    <section class="promo-video" id="promo">
+        <div class="video-overlay"></div>
+        <video autoplay muted loop playsinline>
+            <source src="https://videos.pexels.com/video-files/3045163/3045163-hd_1920_1080_25fps.mp4" type="video/mp4">
+            <source src="https://videos.pexels.com/video-files/2491284/2491284-hd_1920_1080_25fps.mp4" type="video/mp4">
+            <source src="https://videos.pexels.com/video-files/3044083/3044083-hd_1920_1080_25fps.mp4" type="video/mp4">
+            <!-- Fallback: If video doesn't load, background image will show -->
+        </video>
+        <div class="video-content">
+            <h2 class="video-title">Experience the Art of Coffee</h2>
+            <p class="video-subtitle">From bean to cup, we craft every moment with passion</p>
+            <a href="#menu" class="btn btn-primary" style="margin-top: 1rem;">Order Now</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&h=600&fit=crop" alt="Café interior" onerror="this.src='https://images.unsplash.com/photo-1501339847302-ac426a4c7e6f?w=800&h=600&fit=crop'">
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">About Our Café</h2>
+                    <p>Welcome to Aroma Café, where every cup tells a story. We've been serving the finest coffee blends since 2015, sourcing our beans from the world's best coffee regions. Our cozy atmosphere and friendly baristas make every visit a memorable experience.</p>
+                    <p>We believe in the perfect balance of quality, community, and comfort. Whether you're here for a quick espresso or a leisurely afternoon with friends, Aroma Café is your home away from home.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <h2 class="section-title">Our Special Menu</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400&h=300&fit=crop" alt="Espresso" onerror="this.src='https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=400&h=300&fit=crop'">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Espresso</h3>
+                        <p>Rich and bold, our signature espresso is the perfect pick-me-up.</p>
+                        <div class="menu-footer">
+                            <span class="price">$3.50</span>
+                            <button class="btn-add-cart" data-name="Espresso" data-price="3.50">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop" alt="Cappuccino" onerror="this.src='https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=400&h=300&fit=crop'">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Cappuccino</h3>
+                        <p>Perfectly steamed milk foam over our premium espresso blend.</p>
+                        <div class="menu-footer">
+                            <span class="price">$4.50</span>
+                            <button class="btn-add-cart" data-name="Cappuccino" data-price="4.50">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=400&h=300&fit=crop" alt="Latte" onerror="this.src='https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=400&h=300&fit=crop'">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Latte</h3>
+                        <p>Smooth and creamy, our latte is a customer favorite.</p>
+                        <div class="menu-footer">
+                            <span class="price">$4.75</span>
+                            <button class="btn-add-cart" data-name="Latte" data-price="4.75">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=400&h=300&fit=crop" alt="Americano" onerror="this.src='https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=300&fit=crop'">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Americano</h3>
+                        <p>Classic espresso with hot water for a smooth, full-bodied taste.</p>
+                        <div class="menu-footer">
+                            <span class="price">$3.75</span>
+                            <button class="btn-add-cart" data-name="Americano" data-price="3.75">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&h=300&fit=crop" alt="Mocha" onerror="this.src='https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=400&h=300&fit=crop'">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Mocha</h3>
+                        <p>Chocolate and espresso combine for the perfect sweet treat.</p>
+                        <div class="menu-footer">
+                            <span class="price">$5.00</span>
+                            <button class="btn-add-cart" data-name="Mocha" data-price="5.00">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=300&fit=crop" alt="Cold Brew" onerror="this.src='https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=400&h=300&fit=crop'">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Cold Brew</h3>
+                        <p>Slow-steeped for 24 hours, smooth and refreshing.</p>
+                        <div class="menu-footer">
+                            <span class="price">$4.25</span>
+                            <button class="btn-add-cart" data-name="Cold Brew" data-price="4.25">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Products Section -->
+    <section class="premium-products" id="products">
+        <div class="container">
+            <h2 class="section-title">Premium Products</h2>
+            <!-- Category Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="coffee-beans">Coffee Beans</button>
+                <button class="filter-btn" data-filter="equipment">Equipment</button>
+                <button class="filter-btn" data-filter="accessories">Accessories</button>
+            </div>
+            <!-- Products Grid -->
+            <div class="products-grid">
+                <div class="product-item" data-category="coffee-beans">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop" alt="Premium Arabica Beans" onerror="this.src='https://images.unsplash.com/photo-1559056199-5ef0eba8b323?w=400&h=400&fit=crop'">
+                    </div>
+                    <div class="product-content">
+                        <h3>Premium Arabica Beans</h3>
+                        <p>Single-origin beans from Ethiopia</p>
+                        <span class="product-price">$24.99</span>
+                    </div>
+                </div>
+                <div class="product-item" data-category="coffee-beans">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1559056199-5ef0eba8b323?w=400&h=400&fit=crop" alt="Colombian Blend" onerror="this.src='https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop'">
+                    </div>
+                    <div class="product-content">
+                        <h3>Colombian Blend</h3>
+                        <p>Rich and smooth medium roast</p>
+                        <span class="product-price">$22.99</span>
+                    </div>
+                </div>
+                <div class="product-item" data-category="equipment">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1517668808823-f8f85e35e5a1?w=400&h=400&fit=crop" alt="French Press" onerror="this.src='https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop'">
+                    </div>
+                    <div class="product-content">
+                        <h3>French Press</h3>
+                        <p>Premium glass French press</p>
+                        <span class="product-price">$34.99</span>
+                    </div>
+                </div>
+                <div class="product-item" data-category="equipment">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=400&h=400&fit=crop" alt="Espresso Machine" onerror="this.src='https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop'">
+                    </div>
+                    <div class="product-content">
+                        <h3>Espresso Machine</h3>
+                        <p>Professional-grade espresso maker</p>
+                        <span class="product-price">$299.99</span>
+                    </div>
+                </div>
+                <div class="product-item" data-category="accessories">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=400&h=400&fit=crop" alt="Coffee Grinder" onerror="this.src='https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop'">
+                    </div>
+                    <div class="product-content">
+                        <h3>Burr Coffee Grinder</h3>
+                        <p>Precision grinding for perfect coffee</p>
+                        <span class="product-price">$89.99</span>
+                    </div>
+                </div>
+                <div class="product-item" data-category="accessories">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400&h=400&fit=crop" alt="Coffee Mugs Set" onerror="this.src='https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop'">
+                    </div>
+                    <div class="product-content">
+                        <h3>Ceramic Mugs Set</h3>
+                        <p>Set of 4 handcrafted ceramic mugs</p>
+                        <span class="product-price">$39.99</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"The best coffee I've ever had! The atmosphere is cozy and the staff is incredibly friendly. I come here every morning before work."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop" alt="Sarah Johnson" onerror="this.src='https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop'">
+                        <div>
+                            <h4>Sarah Johnson</h4>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Aroma Café has become my favorite spot for weekend brunches. The latte art is amazing and the pastries are always fresh. Highly recommend!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="Michael Chen" onerror="this.src='https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop'">
+                        <div>
+                            <h4>Michael Chen</h4>
+                            <span>Food Blogger</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Perfect place to work remotely. Great WiFi, delicious coffee, and a peaceful environment. The cold brew is my absolute favorite!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop" alt="Emily Rodriguez" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop'">
+                        <div>
+                            <h4>Emily Rodriguez</h4>
+                            <span>Remote Worker</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Subscribe to our newsletter for exclusive offers and coffee tips</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-form-container">
+                    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" name="name" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="location-info">
+                        <h3>Visit Us</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Coffee Street, City, State 12345</p>
+                        <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@aromacafe.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Sat: 7AM - 8PM | Sun: 8AM - 6PM</p>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.184132189002!2d-73.98811768459418!3d40.75889597932681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus" 
+                                width="100%" 
+                                height="300" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Aroma Café | All Rights Reserved</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-modal-content">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+                <button class="cart-close" id="cartClose">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- Cart items will be dynamically added here -->
+                <p class="empty-cart">Your cart is empty</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <strong>Total: $<span id="cartTotal">0.00</span></strong>
+                </div>
+                <button class="btn btn-primary checkout-btn" id="checkoutBtn" disabled>Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Delivery Form Modal -->
+    <div class="delivery-modal" id="deliveryModal">
+        <div class="delivery-modal-content">
+            <div class="delivery-header">
+                <h2>Delivery Information</h2>
+                <button class="delivery-close" id="deliveryClose">&times;</button>
+            </div>
+            <form class="delivery-form" id="deliveryForm">
+                <div class="form-group">
+                    <input type="text" name="deliveryName" id="deliveryName" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" name="deliveryAddress" id="deliveryAddress" placeholder="Delivery Address" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" name="deliveryPhone" id="deliveryPhone" placeholder="Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <textarea name="orderNotes" id="orderNotes" rows="3" placeholder="Order Notes (optional)"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Place Order</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Order Confirmation Modal -->
+    <div class="confirmation-modal" id="confirmationModal">
+        <div class="confirmation-modal-content">
+            <div class="confirmation-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Order Confirmed!</h2>
+            <p>Thank you for your order. We'll prepare it right away and deliver it to you soon.</p>
+            <button class="btn btn-primary" id="confirmationClose">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
